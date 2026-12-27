@@ -80,7 +80,7 @@ See [TEMPLATE_GUIDE.md](TEMPLATE_GUIDE.md) for detailed instructions.
 
 ```hcl
 module "cloudwatch_dashboard" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-cloudwatch-dashboard-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-cloudwatch-dashboard-aws.git?ref=v1.1.0"
 
   # tf-label naming inputs (namespace + stage + name -> id "myorg-prod-web")
   namespace = "myorg"
@@ -98,7 +98,7 @@ Set `enabled = false` to keep the module in configuration while creating no reso
 
 ```hcl
 module "cloudwatch_dashboard" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-cloudwatch-dashboard-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-cloudwatch-dashboard-aws.git?ref=v1.1.0"
 
   enabled   = false
   namespace = "myorg"
